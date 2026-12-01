@@ -2,8 +2,8 @@
 Replication code for the JFE Paper "A Run on Fossil Fuel? Climate Change and Transition Risk" by Michael Barnett.
 
 To derive the results in the paper, there are two main sets of code that need to be run:
-1. Motivating Empirical Analysis (Section 3 of the paper)
-2. Numerical Solutions of the Dynamic Model of Climate-Linked Transition Risk (Sections 4–6 of the paper)
+- Motivating Empirical Analysis (Section 3 of the paper)
+- Numerical Solutions of the Dynamic Model of Climate-Linked Transition Risk (Sections 4–6 of the paper)
    
 This repository contains folders for each set of results. I outline the code provided, as well as details about running the code, in order to allow users to replicate the results provided in the paper.
 

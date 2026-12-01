@@ -11,7 +11,7 @@ This repository contains folders for each set of results. I outline the code pro
 Results for the empirical analysis require the following code and data:
 1. ClimateTransition_Construction_Monthly_Submit.do 
 2. ROFF_Empirical_DataConstruction_Submit.do and ROFF_Empirical_DataConstruction_NoGFC_Submit.do
-   **a**. ROFF_Empirical_DataConstruction_CSVs folder
+  - **a.** ROFF_Empirical_DataConstruction_CSVs folder
 4. ROFF_Empirical_EventStudy_Submit.do 
 5. ROFF_Empirical_EventStudy_appendix_table_gfc.do 
 6. ROFF_VAR_ClimateTransition_Submit.m 
@@ -19,13 +19,13 @@ Results for the empirical analysis require the following code and data:
 ## Sections 4 - 6: Numerical Solutions of the Dynamic Model of Climate-Linked Transition Risk
 There are multiple model specifications solved to derive the numerical results from the model:
 1. Calibration
-   a. ROFF_Lambda_Calibrate_Submit.m
-   b. ROFF_TFP_Calibrate_Submit.m
-   c. ROFF_EZ_Calibrate_Submit.m
+   - ROFF_Lambda_Calibrate_Submit.m
+   - ROFF_TFP_Calibrate_Submit.m
+   - ROFF_EZ_Calibrate_Submit.m
 3. Baseline model
-   a. Competitive equilibrium, Social Planner's Solution, Partial Internalization
-   b. Technology and Tax shocks
-   c. Alternative jump intensities
+   - Competitive equilibrium, Social Planner's Solution, Partial Internalization
+   - Technology and Tax shocks
+   - Alternative jump intensities
 5. Epstein-Zin multiple energy inputs extended model
    a. 
 7. Impulse response comparison

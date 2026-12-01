@@ -18,9 +18,20 @@ Results for the empirical analysis require the following code and data:
 
 ## Sections 4 - 6: Numerical Solutions of the Dynamic Model of Climate-Linked Transition Risk
 There are multiple model specifications solved to derive the numerical results from the model:
-1. ... (Baseline model competitive equilibrium)
-2. ... (Baseline model social planner's solution)
-3. ... (Alternative model specifications)
+1. Calibration
+   a. ROFF_Lambda_Calibrate_Submit.m
+   b. ROFF_TFP_Calibrate_Submit.m
+   c. ROFF_EZ_Calibrate_Submit.m
+3. Baseline model
+   a. Competitive equilibrium, Social Planner's Solution, Partial Internalization
+   b. Technology and Tax shocks
+   c. Alternative jump intensities
+5. Epstein-Zin multiple energy inputs extended model
+   a. 
+7. Impulse response comparison
+   a. ROFF_JFE_R1_Shell_Shocks.m and ROFF_JFE_R1_05022026_extnd_shocks.sh
+   b. ROFF_JFE_R1_AP_Shell_Shocks.m and ROFF_JFE_R1_AP_05022026_extnd_shocks.sh
+   c. ROFF_JFE_Sims_Comp_IRF.m
 
 ## Appendix Material
 There are a number of additional results in the appendix...
@@ -35,4 +46,4 @@ The code in each set needs to be run in the order listed above, where the "Smart
 
 I ran the empirical jobs using Stata 18 on my personal laptop. Each model solution case takes ... hours to run.
 
-I ran the theoretical jobs on the ASU Sol high-performance-computing servers. This was done to run multiple jobs simultaneously. This can also be done reasonably using Matlab on a personal laptop. Each model solution case takes ... hours to run.
+I ran the theoretical jobs on the ASU Sol high-performance-computing servers. This was done to run multiple jobs simultaneously. This can also be done reasonably using Matlab on a personal laptop. Each model solution case takes approximately ... hours to run.

@@ -23,9 +23,10 @@ There are multiple model specifications solved to derive the numerical results f
    - `ROFF_TFP_Calibrate_Submit.m`
    - `ROFF_EZ_Calibrate_Submit.m`
 2. Baseline model
-   - Competitive equilibrium, Social Planner's Solution, Partial Internalization
-   - Technology and Tax shocks
-   - Alternative jump intensities
+   - Competitive equilibrium, Social Planner's Solution, Partial Internalization; Technology and Tax shocks; Alternative jump intensities
+   - `ROFF_JFE_R1_Shell.m` and `ROFF_JFE_R1_Extnd_Submit.sh`
+   - `ROFF_JFE_R1_AP_Shell.m` and `ROFF_JFE_R1_AP_Extnd_Submit.sh`
+   - `ROFF_JFE_R1_Sims_Comp_Alt.m` and `ROFF_JFE_R1_Sims_Comp_Extnd.m` and `ROFF_JFE_R1_Sims_Comp_Update.m`
 3. Epstein-Zin multiple energy inputs extended model
    - *(Add file or sub-item here)*
 4. Impulse response comparison

@@ -11,7 +11,7 @@ This repository contains folders for each set of results. I outline the code pro
 Results for the empirical analysis require the following code and data:
 1. ClimateTransition_Construction_Monthly_Submit.do 
 2. ROFF_Empirical_DataConstruction_Submit.do and ROFF_Empirical_DataConstruction_NoGFC_Submit.do
-   a. ROFF_Empirical_DataConstruction_CSVs folder
+   **a**. ROFF_Empirical_DataConstruction_CSVs folder
 4. ROFF_Empirical_EventStudy_Submit.do 
 5. ROFF_Empirical_EventStudy_appendix_table_gfc.do 
 6. ROFF_VAR_ClimateTransition_Submit.m 

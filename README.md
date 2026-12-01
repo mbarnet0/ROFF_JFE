@@ -27,8 +27,10 @@ There are multiple model specifications solved to derive the numerical results f
    - `ROFF_JFE_R1_Shell.m` and `ROFF_JFE_R1_Extnd_Submit.sh`
    - `ROFF_JFE_R1_AP_Shell.m` and `ROFF_JFE_R1_AP_Extnd_Submit.sh`
    - `ROFF_JFE_R1_Sims_Comp_Alt.m` and `ROFF_JFE_R1_Sims_Comp_Extnd.m` and `ROFF_JFE_R1_Sims_Comp_Update.m`
-3. Epstein-Zin multiple energy inputs extended model
-   - *(Add file or sub-item here)*
+3. Extended model with multiple energy inputs
+   - `ROFF_3D_OilCoalGreen_SimpleLog.m` and `ROFF_3D_OCG_SimpleLog.sh`
+   - `ROFF_3D_OilCoalGreen_AP_SimpleLog.m` and `ROFF_3D_OCG_SimpleLog_AP.sh`
+   - `ROFF_3D_OilCoalGreen_SimpleLog_Sims_Comp.m`
 4. Impulse response comparison
    - `ROFF_JFE_R1_Shell_Shocks.m` and `ROFF_JFE_R1_05022026_extnd_shocks.sh`
    - `ROFF_JFE_R1_AP_Shell_Shocks.m` and `ROFF_JFE_R1_AP_05022026_extnd_shocks.sh`
@@ -36,8 +38,8 @@ There are multiple model specifications solved to derive the numerical results f
 
 ## Appendix Material
 There are a number of additional results in the appendix...
-1. ...
-2. ...
+1. *(Specify cases from above)*
+2. *(Specify cases from above)*
 
 ## Replicating the Results
 

@@ -11,7 +11,7 @@ This repository contains folders for each set of results. I outline the code pro
 Results for the empirical analysis require the following code and data:
 1. `ClimateTransition_Construction_Monthly_Submit.do`
 2. `ROFF_Empirical_DataConstruction_Submit.do` and `ROFF_Empirical_DataConstruction_NoGFC_Submit.do`
-   - **a.** `ROFF_Empirical_DataConstruction_CSVs` folder
+   - `ROFF_Empirical_DataConstruction_CSVs` folder
 3. `ROFF_Empirical_EventStudy_Submit.do`
 4. `ROFF_Empirical_EventStudy_appendix_table_gfc.do`
 5. `ROFF_VAR_ClimateTransition_Submit.m`
@@ -27,11 +27,11 @@ There are multiple model specifications solved to derive the numerical results f
    - Technology and Tax shocks
    - Alternative jump intensities
 3. Epstein-Zin multiple energy inputs extended model
-   - **a.** *(Add file or sub-item here)*
+   - *(Add file or sub-item here)*
 4. Impulse response comparison
-   - **a.** `ROFF_JFE_R1_Shell_Shocks.m` and `ROFF_JFE_R1_05022026_extnd_shocks.sh`
-   - **b.** `ROFF_JFE_R1_AP_Shell_Shocks.m` and `ROFF_JFE_R1_AP_05022026_extnd_shocks.sh`
-   - **c.** `ROFF_JFE_Sims_Comp_IRF.m`
+   - `ROFF_JFE_R1_Shell_Shocks.m` and `ROFF_JFE_R1_05022026_extnd_shocks.sh`
+   - `ROFF_JFE_R1_AP_Shell_Shocks.m` and `ROFF_JFE_R1_AP_05022026_extnd_shocks.sh`
+   - `ROFF_JFE_Sims_Comp_IRF.m`
 
 ## Appendix Material
 There are a number of additional results in the appendix...
